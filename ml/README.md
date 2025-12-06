@@ -1,0 +1,1 @@
+See farmsense_train.ipynb - includes TensorFlow training and TFLite export steps. (Notebook not included in this package due to size; ask if you want the runnable .ipynb).
